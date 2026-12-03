@@ -1,12 +1,6 @@
-import os
-import pwd
-from pathlib import Path
-
 import decman
 
-user = os.environ.get("SUDO_USER") or os.environ["USER"]
-home = Path(pwd.getpwnam(user).pw_dir)
-root = Path(__file__).resolve().parents[2]
+from lib.files import ROOT, user_config
 
 decman.pacman.packages |= {
     "niri",
@@ -16,9 +10,8 @@ decman.pacman.packages |= {
     "alacritty",
 }
 
-for config_file in (root / "config/niri").glob("*.kdl"):
-    decman.files[str(home / ".config/niri" / config_file.name)] = decman.File(
-        source_file=str(config_file),
-        owner=user,
-        permissions=0o644,
+for config_file in (ROOT / "config/niri").glob("*.kdl"):
+    user_config(
+        f".config/niri/{config_file.name}",
+        f"config/niri/{config_file.name}",
     )

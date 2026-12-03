@@ -1,19 +1,12 @@
-import os
-import pwd
-from pathlib import Path
-
 import decman
 
-user = os.environ.get("SUDO_USER") or os.environ["USER"]
-home = Path(pwd.getpwnam(user).pw_dir)
-root = Path(__file__).resolve().parents[2]
+from lib.files import user_config
 
 decman.pacman.packages |= {
     "zed",
 }
 
-decman.files[str(home / ".config/zed/settings.json")] = decman.File(
-    source_file=str(root / "config/zed/settings.json"),
-    owner=user,
-    permissions=0o644,
+user_config(
+    ".config/zed/settings.json",
+    "config/zed/settings.json",
 )

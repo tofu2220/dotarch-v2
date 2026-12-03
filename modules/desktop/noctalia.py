@@ -1,12 +1,6 @@
-import os
-import pwd
-from pathlib import Path
-
 import decman
 
-user = os.environ.get("SUDO_USER") or os.environ["USER"]
-home = Path(pwd.getpwnam(user).pw_dir)
-root = Path(__file__).resolve().parents[2]
+from lib.files import user_config
 
 decman.pacman.packages |= {
     "noctalia",
@@ -14,8 +8,7 @@ decman.pacman.packages |= {
 
 decman.systemd.enabled_units |= {"bluetooth.service"}
 
-decman.files[str(home / ".config/noctalia/dotarch.toml")] = decman.File(
-    source_file=str(root / "config/noctalia/dotarch.toml"),
-    owner=user,
-    permissions=0o644,
+user_config(
+    ".config/noctalia/dotarch.toml",
+    "config/noctalia/dotarch.toml",
 )
