@@ -1,0 +1,25 @@
+// This config is in the KDL format: https://kdl.dev
+// "/-" comments out the following node.
+// Check the wiki for a full description of the configuration:
+// https://niri-wm.github.io/niri/Configuration:-Introduction
+
+// Configuration modules
+include "input.kdl"
+include "output.kdl"
+include "layout.kdl"
+include "animation.kdl"
+include "window-rules.kdl"
+include "binds.kdl"
+include "autostart.kdl"
+
+// General settings
+hotkey-overlay {
+    // Uncomment this line to disable the "Important Hotkeys" pop-up at startup.
+    skip-at-startup
+}
+
+// Ask apps to omit client-side decorations; restart apps after changing.
+prefer-no-csd
+
+// Save screenshots with the capture date and time; use null to disable saving.
+screenshot-path "~/Pictures/Screenshots/Screenshot from %Y-%m-%d %H-%M-%S.png"

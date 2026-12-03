@@ -1,0 +1,20 @@
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Build artifacts and package caches
+build/
+dist/
+*.egg-info/
+*.pkg.tar.*
+
+# Local editor files and logs
+.DS_Store
+*.swp
+*.swo
+*.log

@@ -1,0 +1,69 @@
+{
+  "policies": {
+    "Homepage": {
+      "StartPage": "previous-session"
+    },
+    "SearchSuggestEnabled": false,
+    "FirefoxHome": {
+      "SponsoredTopSites": false,
+      "SponsoredStories": false
+    },
+    "DNSOverHTTPS": {
+      "Enabled": true,
+      "ProviderURL": "https://mozilla.cloudflare-dns.com/dns-query"
+    },
+    "DisableFormHistory": true,
+    "OfferToSaveLogins": false,
+    "AutofillCreditCardEnabled": false,
+    "AutofillAddressEnabled": false,
+    "AIControls": {
+      "Default": {
+        "Value": "blocked"
+      }
+    },
+    "Permissions": {
+      "Location": {
+        "BlockNewRequests": true
+      },
+      "Autoplay": {
+        "Default": "block-audio-video"
+      }
+    },
+    "DisableTelemetry": true,
+    "DisableRemoteImprovements": true,
+    "Preferences": {
+      "layout.css.prefers-color-scheme.content-override": {
+        "Value": 1,
+        "Status": "user"
+      },
+      "layout.spellcheckDefault": {
+        "Value": 0,
+        "Status": "user"
+      },
+      "browser.newtabpage.activity-stream.showSponsoredCheckboxes": {
+        "Value": false,
+        "Status": "user"
+      },
+      "browser.urlbar.suggest.trending": {
+        "Value": false,
+        "Status": "user"
+      },
+      "browser.urlbar.suggest.history": {
+        "Value": false,
+        "Status": "user"
+      },
+      "browser.urlbar.suggest.topsites": {
+        "Value": false,
+        "Status": "user"
+      },
+      "browser.urlbar.suggest.recentsearches": {
+        "Value": false,
+        "Status": "user"
+      },
+      "browser.urlbar.suggest.engines": {
+        "Value": false,
+        "Status": "user"
+      }
+    }
+  }
+}

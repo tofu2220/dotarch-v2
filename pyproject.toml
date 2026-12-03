@@ -1,0 +1,6 @@
+[tool.basedpyright]
+reportOptionalMemberAccess = false
+reportUnusedImport = false
+
+[tool.ruff.lint]
+ignore = ["F401"]

@@ -1,0 +1,7 @@
+[audio]
+enable_overdrive = false
+
+[lockscreen]
+enabled = true
+lock_before_suspend = true
+grace_period_seconds = 0
