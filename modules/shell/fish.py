@@ -5,6 +5,7 @@ from lib.files import user_config
 decman.pacman.packages |= {
     "fish",
     "starship",
+    "zoxide",
 }
 
 user_config(
