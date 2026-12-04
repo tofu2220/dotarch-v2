@@ -1,0 +1,20 @@
+[Unit]
+Description=SpoofDPI Proxy
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/spoofdpi \
+    --clean \
+    --app-mode http \
+    --listen-addr 127.0.0.1:8080 \
+    --dns-mode https \
+    --dns-https-url https://cloudflare-dns.com/dns-query \
+    --https-split-mode chunk \
+    --https-chunk-size 1 \
+    --https-disorder \
+    --no-tui
+Restart=on-failure
+NoNewPrivileges=true
+
+[Install]
+WantedBy=default.target
