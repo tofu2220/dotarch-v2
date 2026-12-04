@@ -12,3 +12,5 @@ user_config(
 decman.systemd.enabled_user_units.setdefault(
     USER, set()
 ).add("spoofdpi.service")
+
+# don't use proxy on global (conflict: public internet cafe, steam download)
