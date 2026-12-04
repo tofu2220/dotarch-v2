@@ -1,0 +1,4 @@
+[opener]
+edit = [
+    { run = "mousepad %s", desc = "Open with Mousepad", orphan = true },
+]
