@@ -13,3 +13,5 @@ decman.files["/etc/firefox/policies/policies.json"] = File(
     group="root",
     permissions=0o644,
 )
+
+# to make firefox work with spoofdpi, enable proxy, then enable https only mode

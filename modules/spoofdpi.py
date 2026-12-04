@@ -9,11 +9,6 @@ user_config(
     "config/spoofdpi/spoofdpi.service",
 )
 
-user_config(
-    ".config/environment.d/90-proxy.conf",
-    "config/spoofdpi/proxy.conf",
-)
-
 decman.systemd.enabled_user_units.setdefault(
     USER, set()
 ).add("spoofdpi.service")
