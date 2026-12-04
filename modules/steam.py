@@ -7,4 +7,8 @@ decman.pacman.packages |= {
     "vulkan-icd-loader",
     "lib32-vulkan-icd-loader",
     "steam",
+
+    "gamescope",
+    "gamemode",
+    "lib32-gamemode",
 }
