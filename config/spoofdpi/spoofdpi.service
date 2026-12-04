@@ -5,15 +5,16 @@ Description=SpoofDPI Proxy
 Type=simple
 ExecStart=/usr/bin/spoofdpi \
     --clean \
+    --no-tui \
     --app-mode http \
     --listen-addr 127.0.0.1:8080 \
     --dns-mode https \
     --dns-https-url https://cloudflare-dns.com/dns-query \
     --https-split-mode chunk \
     --https-chunk-size 1 \
-    --https-disorder \
-    --no-tui
+    --https-disorder
 Restart=on-failure
+RestartSec=3s
 NoNewPrivileges=true
 
 [Install]
