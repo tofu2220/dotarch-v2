@@ -7,7 +7,6 @@ decman.pacman.packages |= {
     "xwayland-satellite",
     "xdg-desktop-portal-gnome",
     "xdg-desktop-portal-gtk",
-    "alacritty",
 }
 
 for config_file in (ROOT / "config/niri").glob("*.kdl"):
